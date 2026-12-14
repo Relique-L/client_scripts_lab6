@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Безопасная доска комментариев</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <main class="container">
+            <h1>Доска комментариев</h1>
+            
+            <form id="comment-form" class="comment-form" novalidate>
+                <div class="field">
+                    <label for="name-input">Имя</label>
+                    <input
+                    id="name-input"
+                    type="text"
+                    name="name"
+                    placeholder="2-30 символов">
+                </div>
+                <div class="field">
+                    <label for="comment-input">Комментарий</label>
+                    <textarea
+                    id="comment-input"
+                    name="comment"
+                    rows="4"
+                    placeholder="1-200 символов"></textarea>
+                </div>
+                <button type="submit" class="btn-submit">Добавить</button>
+                <p id="form-error" class="form-error" hidden></p>
+            </form>
+            
+            <section class="comments-section">
+                <h2>Комментарии <span class="counter" id="comment-counter">0</span></h2>
+                <ul id="comments-list" class="comments-list"></ul>
+                <p id="empty-state" class="empty-state">Пока нет комментариев</p>
+            </section>
+        </main>
+    
+        <script src="app.js"></script>
+    </body>
+</html>
